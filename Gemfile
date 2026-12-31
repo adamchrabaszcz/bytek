@@ -3,5 +3,5 @@
 source "https://rubygems.org"
 
 gem "bashcov", "4.0.3"
-gem "simplecov", "1.3.2"
+gem "simplecov", "1.4.0"
 gem "simplecov-cobertura", "4.0.0"
